@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b16">
+<title>For James | Alien Kutty ❤️</title>
+<style>
+:root{--bg:#100b16;--pink:#ff8db7;--gold:#f3d69a;--cream:#fff1e9;--muted:#d8c8d7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit}
+#intro{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px;background:radial-gradient(ellipse at 50% 42%,#542443 0%,#241326 42%,#100b16 78%);position:relative;isolation:isolate}
+.intro-inner{max-width:540px}
+.planet{font-size:64px;display:block;filter:drop-shadow(0 0 20px #ff8db7);animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(8deg)}}
+.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;margin:20px 0}
+#intro h1{font-size:clamp(2.4rem,9vw,4.8rem);color:var(--pink);line-height:1.08;text-shadow:0 0 28px #ff8db766}
+#intro p{color:#f4dce9;line-height:1.9;margin:22px auto;max-width:390px}
+.primary{border:0;border-radius:999px;padding:15px 27px;color:#28101e;background:linear-gradient(120deg,#ffd9e8,#f3c77f);font-weight:bold;letter-spacing:1px;box-shadow:0 8px 35px #ff8db744;cursor:pointer;transition:.25s}
+.primary:active{transform:scale(.96)}
+#main{display:none}
+.hero{min-height:83svh;display:grid;place-items:center;text-align:center;padding:70px 22px;background:radial-gradient(ellipse at center,#51213e,#100b16 72%)}
+.hero .eyebrow{margin:0 0 22px}
+.hero h1{font-size:clamp(3rem,12vw,6.8rem);line-height:.98;color:var(--pink);text-shadow:0 0 35px #ff8db755}
+.hero h1 span{display:block;color:var(--gold);font-size:.47em;letter-spacing:7px;margin-top:20px}
+.hero p{max-width:570px;color:var(--muted);line-height:1.9;margin:26px auto 0;font-size:1.05rem}
+.scroll{margin-top:42px;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px;animation:nudge 1.6s infinite}
+@keyframes nudge{50%{transform:translateY(8px)}}
+.section-intro{text-align:center;padding:75px 22px 25px}
+.section-intro h2{color:var(--pink);font-size:clamp(2rem,7vw,3.1rem);margin-bottom:12px}
+.section-intro p{color:var(--muted);line-height:1.8}
+.gallery{max-width:1050px;margin:auto;padding:10px 22px 65px}
+.memory{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(20px,5vw,55px);margin:45px 0 85px;opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}
+.memory.show{opacity:1;transform:none}
+.memory:nth-child(even) .photo-wrap{order:2}
+.photo-wrap{position:relative}
+.photo-wrap:after{content:"";position:absolute;inset:12px -10px -10px 12px;border:1px solid #f3d69a88;border-radius:20px;z-index:-1}
+.memory img{display:block;width:100%;height:clamp(280px,42vw,470px);object-fit:cover;object-position:center;border-radius:18px;border:1px solid #ff8db766;box-shadow:0 18px 55px #0008;background:#241326}
+.memory-copy .count{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--gold)}
+.memory-copy h3{font-size:clamp(1.6rem,4vw,2.4rem);color:var(--pink);margin:15px 0}
+.memory-copy p{font-size:1.04rem;line-height:1.95;color:#e8dce6}
+.memory-copy .tiny-heart{color:var(--pink);font-size:22px;margin-top:17px}
+.feature{margin:40px auto 90px;max-width:850px;padding:34px 28px;text-align:center;border:1px solid #f3d69a66;border-radius:24px;background:linear-gradient(145deg,#ffffff0c,#ff8db70a);box-shadow:0 20px 60px #0005}
+.feature .tag{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--gold)}
+.feature h3{font-size:clamp(1.8rem,6vw,2.8rem);color:var(--pink);margin:18px 0}
+.feature p{color:#eadde7;line-height:2;font-size:1.05rem;max-width:690px;margin:auto}
+.feature .quote{font-style:italic;color:var(--gold);margin-top:20px}
+#together{padding:75px 20px 85px;text-align:center;background:linear-gradient(180deg,#100b16,#291427 48%,#100b16)}
+#together h2{font-size:clamp(2rem,7vw,3.3rem);color:var(--pink);margin-bottom:12px}
+#together .subtitle{color:var(--gold);font-style:italic;margin-bottom:30px}
+.final-photo{width:min(92%,680px);max-height:680px;object-fit:cover;border-radius:22px;border:2px solid var(--gold);box-shadow:0 20px 65px #0009}
+.letter{max-width:760px;margin:42px auto 0;text-align:left;padding:clamp(24px,5vw,42px);border:1px solid #ff8db766;border-radius:22px;background:#ffffff09}
+.letter h3{text-align:center;color:var(--gold);font-size:1.8rem;margin-bottom:24px}
+.letter p{color:#f0e3ed;line-height:2;font-size:1.04rem;margin:0 0 17px}
+.letter .sign{color:var(--pink);font-size:1.2rem;font-style:italic;margin-top:26px}
+.roles{max-width:760px;margin:35px auto 0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.role{border:1px solid #f3d69a55;background:#ffffff08;border-radius:14px;padding:16px 10px;color:var(--gold);font-size:.96rem}
+.closing{min-height:65svh;display:grid;place-items:center;text-align:center;padding:70px 22px;background:radial-gradient(ellipse,#54213e,#100b16 72%)}
+.closing .heart{font-size:65px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+.closing h2{font-size:clamp(2.6rem,10vw,5.5rem);color:var(--pink);margin:20px 0}
+.closing p{max-width:610px;line-height:2;color:#f0e2ec;font-size:1.08rem}
+.closing .forever{color:var(--gold);font-style:italic;margin-top:27px;font-size:1.25rem}
+footer{text-align:center;padding:24px;color:#9d899b;font:11px Arial,sans-serif;letter-spacing:1px}
+.float-heart{position:fixed;bottom:-30px;z-index:5;pointer-events:none;color:#ff8db7;animation:rise 7s linear forwards;text-shadow:0 0 12px #ff8db7}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:700px){.memory{grid-template-columns:1fr;gap:23px;margin:32px 0 65px}.memory:nth-child(even) .photo-wrap{order:0}.memory img{height:auto;max-height:560px;aspect-ratio:4/5}.memory-copy{padding:0 5px}.feature{margin:20px 18px 70px;padding:28px 21px}.roles{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section id="intro">
+  <div class="intro-inner">
+    <span class="planet">👽❤️</span>
+    <div class="eyebrow">A tiny surprise, made with love</div>
+    <h1>Open it,<br>Alien Kutty!</h1>
+    <p>Hey James… this little corner of the internet is only for you. Take a breath, tap below, and scroll through a few memories that mean a lot to me.</p>
+    <button class="primary" onclick="openSurprise()">OPEN YOUR SURPRISE ✨</button>
+  </div>
+</section>
+
+<main id="main">
+  <header class="hero">
+    <div>
+      <div class="eyebrow">For my brother, my partner, my person</div>
+      <h1>HAPPY<br>BIRTHDAY<span>JAMES EBEN RAJ</span></h1>
+      <p>Some people enter our lives as friends and slowly become family. You are one of those rare people, James. This is a small collection of memories, gratitude and promises for you.</p>
+      <div class="scroll">SCROLL SLOWLY · THE MEMORIES ARE WAITING ↓</div>
+    </div>
+  </header>
+
+  <section class="section-intro">
+    <h2>A Gallery of You ✨</h2>
+    <p>Every picture holds a different version of you.<br>And every version is someone I'm lucky to know.</p>
+  </section>
+
+  <section class="gallery">
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_50_16 AM.png" alt="James memory 1"></div><div class="memory-copy"><div class="count">MEMORY 01</div><h3>One of a kind</h3><p>James, you have your own way of making ordinary days memorable. Never forget how much your presence, your laughter and your friendship mean to the people around you.</p><div class="tiny-heart">♡</div></div></article>
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_51_13 AM.png" alt="James memory 2"></div><div class="memory-copy"><div class="count">MEMORY 02</div><h3>Keep being you</h3><p>Behind every picture is a person with dreams, struggles and a thousand untold stories. I hope life gives you every reason to smile and the courage to chase everything you dream about.</p><div class="tiny-heart">♡</div></div></article>
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_51_41 AM.png" alt="James memory 3"></div><div class="memory-copy"><div class="count">MEMORY 03</div><h3>Built for bigger things</h3><p>I have seen your determination, and I know there is so much more waiting for you. May this new year of your life bring growth, peace, good health and opportunities worthy of your effort.</p><div class="tiny-heart">♡</div></div></article>
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_52_34 AM.png" alt="James memory 4"></div><div class="memory-copy"><div class="count">MEMORY 04</div><h3>The little moments matter</h3><p>Not every memory needs a grand occasion. Sometimes the simplest moments become precious because of the people in them. Thank you for being someone I can share those moments with.</p><div class="tiny-heart">♡</div></div></article>
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_52_42 AM.png" alt="James memory 5"></div><div class="memory-copy"><div class="count">MEMORY 05</div><h3>Dream big, brother</h3><p>May you keep becoming the person you aspire to be. I will always be cheering for your wins, standing beside you through the difficult days and reminding you of your worth when you forget it.</p><div class="tiny-heart">♡</div></div></article>
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_52_53 AM.png" alt="James memory 6"></div><div class="memory-copy"><div class="count">MEMORY 06</div><h3>More than a friend</h3><p>Some bonds don't need daily explanations. They are built through trust, respect, shared dreams and showing up when it matters. That's what our bond means to me.</p><div class="tiny-heart">♡</div></div></article>
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_53_03 AM.png" alt="James memory 7"></div><div class="memory-copy"><div class="count">MEMORY 07</div><h3>My favourite teammate</h3><p>From random conversations to serious plans, from laughter to challenges, I'm grateful that I get to share this chapter of life with you. Here's to many more memories ahead.</p><div class="tiny-heart">♡</div></div></article>
+  </section>
+
+  <section class="feature">
+    <div class="tag">THE MEMORY I WILL NEVER FORGET · 08</div>
+    <h3>When you held me up ❤️</h3>
+    <p>During that hackathon, I was in a completely broken state. I was struggling, and somehow you found the strength to motivate me and bring me back up. What makes that moment unforgettable is that you were fighting your own pain too. Even while you were struggling, you chose to comfort me. James, I may never be able to explain how much that meant to me. You didn't just support me that day — you showed me what a brother truly does. I hope I can stand beside you with the same strength whenever you need me.</p>
+    <p class="quote">“You were hurting too, but you still made sure I didn't give up.”</p>
+  </section>
+  <section class="gallery" style="padding-top:0">
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_53_20 AM.png" alt="Our hackathon memory"></div><div class="memory-copy"><div class="count">MEMORY 08 · HACKATHON</div><h3>A brother in the hardest moment</h3><p>This photograph reminds me that true support is not about having a perfect day. It's about choosing to stand beside someone even when your own day is difficult. I will carry that kindness with me.</p></div></article>
+  </section>
+
+  <section class="feature">
+    <div class="tag">A WIN WE SHARE · 09</div>
+    <h3>First Prize — AI Roast Battle 🏆</h3>
+    <p>And then there are the moments when all the hard work turns into a memory worth celebrating. Winning first prize in the AI Roast Battle with you is one of those moments. The award is special, but the teammate beside me makes it even more special. May this be one of many victories we celebrate together.</p>
+    <p class="quote">“One team. One crazy journey. One unforgettable win.”</p>
+  </section>
+  <section class="gallery" style="padding-top:0">
+    <article class="memory"><div class="photo-wrap"><img src="./ChatGPT Image Dec 6, 2026, 01_53_49 AM.png" alt="AI Roast Battle first prize"></div><div class="memory-copy"><div class="count">MEMORY 09 · FIRST PRIZE</div><h3>We did it, brother!</h3><p>Here's to every idea we dare to try, every challenge we take on and every milestone we reach together. This is not the finish line. It's one more reason to aim higher.</p></div></article>
+  </section>
+
+  <section id="together">
+    <h2>And here's my favourite part…</h2>
+    <p class="subtitle">Not just two people in a picture — a bond I want to keep for life.</p>
+    <img class="final-photo" src="./ChatGPT Image Dec 6, 2026, 01_53_57 AM.png" alt="James and his brother together">
+    <div class="letter">
+      <h3>Dear James, ❤️</h3>
+      <p>Happy Birthday, my brother. I call you James, I tease you as Alien Kutty, but deep down you are someone I respect and value more than words can express.</p>
+      <p>You are not just my friend. You are my brother, my supporter, my mentor, my well-wisher and my partner in this journey. As the co-founder of Izel Tech, you are part of a dream that we are building together. I hope we look back one day and feel proud of how far we came — not only because of what we achieved, but because we never stopped believing in the journey.</p>
+      <p>I will never forget how you motivated me during that difficult hackathon moment, even while you were carrying your own pain. That says everything about the kind of person you are. Thank you for being there, for believing in me and for making me feel that I don't have to face every challenge alone.</p>
+      <p>And one more thing: I've already given you a very important future responsibility — you are going to be my future child's godfather! 😂❤️ So don't even think about escaping that duty.</p>
+      <p>I don't know what the future has planned for us. There may be victories, failures, new beginnings and difficult roads. But I genuinely hope we keep growing, supporting each other and celebrating each other's success. Wherever life takes us, I will always wish the best for you.</p>
+      <p>Thank you for being James. Thank you for being my brother. You deserve happiness not just today, but every single day.</p>
+      <p class="sign">With love, respect and brotherhood —<br>Your brother, Rajesh ❤️</p>
+    </div>
+    <div class="roles">
+      <div class="role">My Brother 🤝</div><div class="role">My Supporter ❤️</div>
+      <div class="role">My Mentor 🌟</div><div class="role">My Well-wisher 🫂</div>
+      <div class="role">Izel Tech Co-founder 🚀</div><div class="role">Future Child's Godfather 😂</div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div>
+      <div class="heart">❤️</div>
+      <h2>HAPPY BIRTHDAY,<br>JAMES!</h2>
+      <p>May your life be full of happiness, good health, meaningful achievements and people who value you. Keep smiling, keep growing and keep being the wonderful human being you are.</p>
+      <div class="forever">Once a brother, always a brother. ♾️</div>
+    </div>
+  </section>
+  <footer>MADE WITH LOVE · FROM RAJESH TO JAMES · IZEL TECH ♡</footer>
+</main>
+
+<script>
+function openSurprise(){
+  document.getElementById('intro').style.display='none';
+  document.getElementById('main').style.display='block';
+  window.scrollTo({top:0,behavior:'instant'});
+  reveal();
+  setInterval(makeHeart,850);
+}
+function makeHeart(){
+  const h=document.createElement('span');
+  h.className='float-heart';
+  h.textContent=['♡','♥','✦'][Math.floor(Math.random()*3)];
+  h.style.left=Math.random()*100+'vw';
+  h.style.fontSize=(13+Math.random()*18)+'px';
+  h.style.animationDuration=(5+Math.random()*4)+'s';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),9500);
+}
+let observer;
+function reveal(){
+  const items=document.querySelectorAll('.memory');
+  if(!('IntersectionObserver' in window)){
+    items.forEach(x=>x.classList.add('show'));return;
+  }
+  observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);}
+    });
+  },{threshold:.12});
+  items.forEach(item=>observer.observe(item));
+}
+</script>
+</body>
+</html>
