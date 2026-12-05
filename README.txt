@@ -7,7 +7,7 @@ JAMES' BIRTHDAY SURPRISE WEBSITE
    photo-09.webp
 3. photo-08.webp = the hackathon comfort/support photo.
 4. photo-09.webp = the AI Roast Battle first-prize photo.
-5. photo-10.webp = the final photo of both of you (already included).
+5. photo-10.webp = the final photo of both of you 
 6. Open index.html in Chrome to test.
 
 The page is one HTML file with CSS and JavaScript embedded. The photos are separate image assets.
